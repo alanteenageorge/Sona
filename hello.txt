@@ -1,3 +1,4 @@
 caculator
 
 - addition
+- subtraction
